@@ -1,0 +1,43 @@
+---
+title: "Chapter 3: The Coffee Break"
+simulation: "rounding"
+order: 3
+---
+
+Chaos theory was discovered by accident. And yes, it involved coffee.
+
+### The Rounding Error
+
+In 1961, Edward Lorenz was a meteorologist at MIT. He was running a computer simulation of the weather. It was a primitive computer, the size of a refrigerator, loud and slow.
+
+One day, he wanted to see a sequence of weather again. To save time, he started the simulation from the middle instead of the beginning. He typed in the numbers from a previous printout.
+
+The computer stored the number as **0.506127**.
+
+But on the printout, to save space, it was rounded to **0.506**.
+
+### The Divergence
+
+Lorenz typed in `0.506`, started the machine, and went to get a coffee. He assumed the difference—less than one-thousandth—was like a small gust of wind. In a stable world, it would fade away.
+
+When he returned an hour later, he was shocked. The weather was completely different. The tiny error hadn't faded; it had _amplified_. It had doubled, and doubled again, until the sunny day he expected became a hurricane.
+
+This was the death of long-term weather forecasting. It proved that you can never measure the world precisely enough to predict the future.
+
+<div class="interactive-guide">
+  <h4>
+    <span class="icon">📈</span> Interactive: Seeing the Error
+  </h4>
+  <p>
+    <strong>Look at the graph below.</strong>
+  </p>
+  <p>
+    The <span style={{ color: "#00f2ff" }}>Blue Line</span> is the precise value
+    (0.506127). The <span style={{ color: "#ff0055" }}>Red Line</span> is the
+    rounded value (0.506).
+  </p>
+  <p>
+    Notice how they stay together at first? And then... they split. Once they
+    split, they never come back.
+  </p>
+</div>

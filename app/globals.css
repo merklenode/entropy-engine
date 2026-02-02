@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Modern Luminous SaaS Palette (2026) */
+  --bg-color: #020617;       /* Deep Slate 950 - Richer than black */
+  --bg-panel: #0f172a;       /* Slate 900 */
+  --surface-1: #1e293b;      /* Slate 800 */
+  --surface-2: #334155;      /* Slate 700 */
+  
+  --text-primary: #f8fafc;   /* Slate 50 */
+  --text-secondary: #94a3b8; /* Slate 400 */
+  --text-body: #cbd5e1;      /* Slate 300 */
+  --text-dim: #64748b;       /* Slate 500 */
+  
+  --accent: #6366f1;         /* Indigo 500 - Sophisticated Blue/Purple */
+  --accent-glow: #818cf8;    /* Indigo 400 */
+  --secondary-accent: #38bdf8; /* Sky 400 - Vivid Cyan */
+
+  /* Refined Glassmorphism */
+  --glass-bg: rgba(15, 23, 42, 0.6); /* Tinted with panel color */
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shine: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-outfit), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+}
+
+/* Custom Utilities for Glassmorphism */
+/* Custom Utilities for Glassmorphism */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Reader Typography Override */
+.prose-custom {
+  max-width: 65ch;
+  color: var(--text-body);
+}
+
+.prose-custom h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.prose-custom h2 {
+    font-size: 1.8rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+.prose-custom p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: #d1d1e0;
+}
+
+/* Interactive Figure Box */
+.interactive-figure {
+    background: #0f0f25;
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin: 3rem 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.figure-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.figure-caption {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    margin-bottom: 1rem;
+    font-style: italic;
+    margin-top: 1rem;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 1.5s infinite;
+}
